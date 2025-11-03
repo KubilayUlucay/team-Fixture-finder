@@ -1,0 +1,5 @@
+{
+  "name": "Team Fixtures Finder",
+  "description": "An application to find the upcoming game schedules for Beşiktaş Football, Beşiktaş Basketball, and CS2 Aurora teams, with an option to add fixtures to Google Calendar. Data is fetched using the Gemini API with Google Search grounding for up-to-date information.",
+  "requestFramePermissions": []
+}
